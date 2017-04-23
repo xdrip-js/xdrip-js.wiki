@@ -1,7 +1,13 @@
 Welcome to the xdrip-js wiki!
 
 # Updating NodeJS
-Here are the instructions for updating Node in RPi:
+The version of Node that ships with Raspian is old (v0.10.something). Here are the instructions for updating Node on RPi:
 
 ```
-wget https://nodejs.org/dist/v6.10.2/node-v6.10.2-linux-armv6l.tar.gz
+sudo su -
+apt-get remove nodered -y
+apt-get remove nodejs nodejs-legacy -y
+apt-get remove npm  -y # if you installed npm
+curl -sL https://deb.nodesource.com/setup_5.x | sudo bash -
+apt-get install nodejs -y
+```
