@@ -1,7 +1,10 @@
 Welcome to the xdrip-js wiki!
 
+# Installing on Intel Edison
+Follow these steps in this order
+
 ## Updating NodeJS
-The version of Node that ships with Raspian is old (v0.10.something). Here are the instructions for updating Node on RPi:
+The version of Node that ships with jubilinux is old (v0.10.something). Here are the instructions for updating Node:
 
 ```
 sudo apt-get remove nodered -y
