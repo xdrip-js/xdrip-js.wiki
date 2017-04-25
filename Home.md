@@ -15,7 +15,8 @@ sudo apt-get install nodejs -y
 ```
 
 ## Installing xdrip-js
+The installation instructions for [noble](https://github.com/sandeepmistry/noble) state that the following command needs to be run to install bluez and dependencies:
 ```
 sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
 ```
-This above doesn't seem to work; there may be a conflict with the version of bluez (5.37) already on the Edison. See [this](https://askubuntu.com/questions/723738/install-bluetooth-or-bluez-utils-packages-fails-using-bluez-5-37-or-bluez-4-101) for a possible lead.
+However, the version of bluez installed by `apt-get` is an older version that conflicts with the version used in the docs for bluetooth tethering.
