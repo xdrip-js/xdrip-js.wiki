@@ -19,4 +19,6 @@ The installation instructions for [noble](https://github.com/sandeepmistry/noble
 ```
 sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
 ```
-However, the version of bluez installed by `apt-get` is an older version that conflicts with the version used in the docs for bluetooth tethering.
+However, the version of bluez installed by `apt-get` is an older version that conflicts with the version used in the docs for bluetooth tethering; it seems this step isn't needed with bluez v3.7.
+
+To install xdrip-js for production use, run the command `npm install --production` after cloning the repo.
