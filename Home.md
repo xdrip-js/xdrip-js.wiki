@@ -22,3 +22,8 @@ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
 However, the version of bluez installed by `apt-get` is an older version that conflicts with the version used in the docs for bluetooth tethering; it seems this step isn't needed with bluez v3.7.
 
 To install xdrip-js for production use, run the command `npm install --production` after cloning the repo. There will be a whole bunch of compiler warnings, but it should still work.
+
+## Notes about pairing
+>one place to look is /etc/rc.local which can optionally start the "always pair" bluetooth agent
+>initiate a pairing request with that running and it won't matter what pin you provide; non-interactive pairing >acceptance from the edison to a pair request by another device
+>the always pair agent requires bluez
