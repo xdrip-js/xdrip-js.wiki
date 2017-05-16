@@ -27,3 +27,6 @@ To install xdrip-js for production use, run the command `npm install --productio
 >one place to look is /etc/rc.local which can optionally start the "always pair" bluetooth agent
 >initiate a pairing request with that running and it won't matter what pin you provide; non-interactive pairing >acceptance from the edison to a pair request by another device
 >the always pair agent requires bluez
+
+## kernel issues
+https://www.spinics.net/lists/linux-bluetooth/msg69237.html
