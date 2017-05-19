@@ -30,3 +30,12 @@ To install xdrip-js for production use, run the command `npm install --productio
 
 ## kernel issues
 https://www.spinics.net/lists/linux-bluetooth/msg69237.html
+
+Might be an idea to try
+```text
+btmgmt pairable on
+btmgmt le on
+```
+as per https://github.com/sandeepmistry/bleno/issues/31
+
+Also, note that bluez supports IRKs and resolvable private addresses (RPAs) as of version 5.43. Might need to upgrade. http://www.bluez.org/release-of-bluez-5-43/
