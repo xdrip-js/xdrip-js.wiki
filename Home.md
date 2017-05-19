@@ -35,6 +35,7 @@ Might be an idea to try
 ```text
 btmgmt pairable on
 btmgmt le on
+btmgnt privacy on
 ```
 as per https://github.com/sandeepmistry/bleno/issues/31
 
