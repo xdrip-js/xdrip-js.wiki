@@ -40,3 +40,5 @@ btmgnt privacy on
 as per https://github.com/sandeepmistry/bleno/issues/31
 
 Also, note that bluez supports IRKs and resolvable private addresses (RPAs) as of version 5.43. Might need to upgrade. http://www.bluez.org/release-of-bluez-5-43/
+
+Some useful tips for LE privacy [here](http://events.linuxfoundation.org/sites/events/files/slides/Doing%20Bluetooth%20Low%20Energy%20on%20Linux.pdf)
