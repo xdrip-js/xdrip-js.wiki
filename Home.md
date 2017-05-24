@@ -44,3 +44,5 @@ Also, note that bluez supports IRKs and resolvable private addresses (RPAs) as o
 Some useful tips for LE privacy [here](http://events.linuxfoundation.org/sites/events/files/slides/Doing%20Bluetooth%20Low%20Energy%20on%20Linux.pdf).
 
 Also, from @PieterGit, here's the instructions for loading a vanilla version of the kernel on the edison:  https://edison.internet-share.com/wiki/Using_a_vanilla_Linux_kernel_with_Intel_Edison.
+
+`btmgmt` allows setting privacy. [Here](https://urbanjack.wordpress.com/2014/06/05/how-to-set-bluez-into-ble-or-le-only-mode-ibeacon/) are some details about installing btmgmt. Also see [this](https://keptenkurk.wordpress.com/2016/03/26/connecting-the-medisana-bs440-bluetooth-scale-part-2/).
