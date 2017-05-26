@@ -7,4 +7,5 @@ sudo apt-get install nodejs
 ```
 4. Install xdrip-js: `git clone https://github.com/thebookins/xdrip-js.git`
 5. `cd xdrip-js` and `sudo npm install`
-6. `sudo DEBUG=smp,transmitter,bluetooth-manager node example 40MSXE`
+6. `npm install git+https://github.com/thebookins/noble.git`
+7. `sudo DEBUG=smp,transmitter,bluetooth-manager node example 40MSXE`
