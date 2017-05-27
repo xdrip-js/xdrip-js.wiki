@@ -18,4 +18,8 @@ tar xvf bluez-5.45.tar.xz
 cd bluez-5.45
 sudo apt-get update
 sudo apt-get install -y libusb-dev libdbus-1-dev libglib2.0-dev libudev-dev libical-dev libreadline-dev
+./configure
+make
+sudo make install
 ```
+9. add the pi user to the dbus security for bluetooth in `/etc/dbus-1/system.d/bluetooth.conf` by duplicating the root section and changing the user to pi.
