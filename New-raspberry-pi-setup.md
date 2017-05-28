@@ -10,7 +10,7 @@ sudo apt-get install nodejs
 6. `npm install git+https://github.com/thebookins/noble.git`
 7. `sudo DEBUG=smp,transmitter,bluetooth-manager node example 40MSXE`
 [[images/pairing.png]]
-8. Upgrade bluez to v5.45 (details [here](https://learn.adafruit.com/install-bluez-on-the-raspberry-pi/installation)):
+8. Upgrade bluez to v5.45 (details [here](https://learn.adafruit.com/install-bluez-on-the-raspberry-pi/installation), also see [this](https://stackoverflow.com/questions/41707164/connect-ble-devices-with-raspberry-pi-3-b)):
 ```
 cd ~
 wget http://www.kernel.org/pub/linux/bluetooth/bluez-5.45.tar.xz
