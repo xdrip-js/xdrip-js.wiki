@@ -1,4 +1,4 @@
-1. Download and install raspbian lite as per https://www.raspberrypi.org/downloads/.
+1. Download and install raspbian lite as per https://www.raspberrypi.org/downloads/. To enable ssh, add an empty file called 'ssh' at the root of the SD card. `sudo apt-get update; sudo apt-get upgrade; rapsi-config` as per usual.
 2. Install git: `sudo apt-get install git`
 3. Install nodejs:
 ```
