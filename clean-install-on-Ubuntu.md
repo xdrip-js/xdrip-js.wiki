@@ -1,2 +1,5 @@
  - `sudo apt install git`
- - `sudo apt install npm`
+ - `sudo apt install curl`
+ - `curl -sL https://deb.nodesource.com/setup_6.x | sudo bash -`
+ - `git clone https://
+ - `sudo apt-get install nodejs`
