@@ -1,9 +1,10 @@
 ## Comparing mac smp to edison (mac first, edison second)
 
-  Security request rx
+  Security request rx:
+```
 0b 01
 0b 01
-
+```
   Pairing request tx (19 s later)
 01 04 00 05 10 03 03
 01 04 00 01 10 00 01
