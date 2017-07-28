@@ -22,4 +22,4 @@ sudo apt-get install -y libusb-dev libdbus-1-dev libglib2.0-dev libudev-dev libi
 make
 sudo make install
 ```
-9. add the pi user to the dbus security for bluetooth in `/etc/dbus-1/system.d/bluetooth.conf` by duplicating the root section and changing the user to pi.
+9. add the pi user to the dbus security for bluetooth in `/etc/dbus-1/system.d/bluetooth.conf` by duplicating the root section and changing the user to pi. (See [this post](http://blog.mrgibbs.io/bluez-5-39-ble-setup-on-the-raspberry-pi/) for details.)
